@@ -34,3 +34,15 @@ postgres=# \du
 postgres=# \quit
 $ 
 ```
+
+## GUI Apps
+
+Sequelize should take care of most of this for us, but it might be handy to have one of these installed anyways.
+
+### Cross Platform
+
+The standard GUI app for Postgres is [pgAdmin](https://www.pgadmin.org).
+
+### Mac
+
+[PSequel](http://psequel.com) is a slightly "nicer" Mac app, though has fewer features.
