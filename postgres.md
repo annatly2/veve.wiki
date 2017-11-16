@@ -20,7 +20,13 @@ $ brew services start postgresql
 
 Create a local user `postgres` to standardize across machines (rather than having to change the connection variables on each machine).
 
-```bash
+**NOTE**
+
+`$` denotes bash prompts, which may look different on your system.
+
+`postgres=#` denotes the Postgres prompt seen inside a `psql` session, which should be the same on all systems.
+
+```
 $ psql postgres
 psql(10.1)
 Type "help" for help.
@@ -32,7 +38,12 @@ postgres=# \du
 (displays table of users)
 ...
 postgres=# \quit
-$ 
+```
+
+Create a local database `veve`.
+
+```bash
+$ createdb veve
 ```
 
 ## GUI Apps
