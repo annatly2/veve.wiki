@@ -14,7 +14,7 @@ $ brew services start postgresql
 
 ### Windows
 
-???
+[Official Download Page](https://www.postgresql.org/download/windows/)
 
 ### After Installation
 
