@@ -9,7 +9,8 @@ If `:closet` is `all`, then returns all clothes. Otherwise, only returns clothes
 Expects: JWT Header with token from `/api/token` or `/api/signup`
 
 ```
-x-access-token: "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0ZXN0QGV4YW1wbGUuY29tIiwiZXhwIjoxNTExMTE1OTIwNjg4fQ.gjVB1Cas4Yp_hMqeQw4fxHUl24VNrTTF9x9U3bVyUsE"
+var token = getLocalAccessToken();
+
 ```
 
 Success: JSON
@@ -22,7 +23,6 @@ Success: JSON
       "id": 1,
       "name": "Hawaiian Shirt",
       "category": "shirts",
-      "color": "orange",
       "image": "...base64...",
       "closet": "formal",
       "createdAt": "2017-11-18T20:56:03.136Z",
@@ -56,7 +56,6 @@ x-access-token: "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0ZXN0QGV4YW1wbG
 {
   "name": "Hawaiian Shirt",
   "category": "shirts",
-  "color": "orange",
   "image": "...base64...",
   "closet": "formal"
 }
